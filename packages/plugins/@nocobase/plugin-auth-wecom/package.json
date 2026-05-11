@@ -1,0 +1,34 @@
+{
+  "name": "@nocobase/plugin-auth-wecom",
+  "displayName": "Auth: WeCom",
+  "displayName.zh-CN": "认证：企业微信",
+  "description": "WeCom (Enterprise WeChat) authentication and user sync.",
+  "description.zh-CN": "通过企业微信扫码登录、H5免登，以及通讯录同步。",
+  "version": "0.1.0",
+  "main": "./dist/server/index.js",
+  "license": "AGPL-3.0",
+  "devDependencies": {
+    "@formily/react": "2.x",
+    "antd": "5.x",
+    "react": "18.x",
+    "react-i18next": "^11.15.1"
+  },
+  "peerDependencies": {
+    "@nocobase/actions": "2.x",
+    "@nocobase/auth": "2.x",
+    "@nocobase/client": "2.x",
+    "@nocobase/database": "2.x",
+    "@nocobase/plugin-auth": ">=0.17.0-alpha.7",
+    "@nocobase/plugin-user-data-sync": "2.x",
+    "@nocobase/server": "2.x",
+    "@nocobase/test": "2.x",
+    "@nocobase/utils": "2.x",
+    "@nocobase/cache": "2.x"
+  },
+  "keywords": [
+    "Authentication",
+    "WeCom",
+    "Enterprise WeChat",
+    "企业微信"
+  ]
+}
